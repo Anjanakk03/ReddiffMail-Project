@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-26T15:23:02 IST" name="Default suite" finished-at="2025-11-26T15:23:08 IST" duration-ms="6212">
+    <groups>
+    </groups>
+    <test started-at="2025-11-26T15:23:02 IST" name="Default test" finished-at="2025-11-26T15:23:08 IST" duration-ms="6212">
+      <class name="extentReportPkg.ExtentReportCls">
+        <test-method is-config="true" signature="extentreport()[pri:0, instance:extentReportPkg.ExtentReportCls@2f4948e4]" started-at="2025-11-26T15:23:02 IST" name="extentreport" finished-at="2025-11-26T15:23:05 IST" duration-ms="2909" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extentreport -->
+        <test-method is-config="true" signature="methodUrl()[pri:0, instance:extentReportPkg.ExtentReportCls@2f4948e4]" started-at="2025-11-26T15:23:05 IST" name="methodUrl" finished-at="2025-11-26T15:23:06 IST" duration-ms="1397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodUrl -->
+        <test-method signature="lgVErify()[pri:0, instance:extentReportPkg.ExtentReportCls@2f4948e4]" started-at="2025-11-26T15:23:06 IST" name="lgVErify" finished-at="2025-11-26T15:23:06 IST" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lgVErify -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:extentReportPkg.ExtentReportCls@2f4948e4]" started-at="2025-11-26T15:23:06 IST" name="browserclose" finished-at="2025-11-26T15:23:06 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=lgVErify status=SUCCESS method=ExtentReportCls.lgVErify()[pri:0, instance:extentReportPkg.ExtentReportCls@2f4948e4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="methodUrl()[pri:0, instance:extentReportPkg.ExtentReportCls@2f4948e4]" started-at="2025-11-26T15:23:06 IST" name="methodUrl" finished-at="2025-11-26T15:23:07 IST" duration-ms="690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodUrl -->
+        <test-method signature="titleverify()[pri:0, instance:extentReportPkg.ExtentReportCls@2f4948e4]" started-at="2025-11-26T15:23:07 IST" name="titleverify" finished-at="2025-11-26T15:23:07 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleverify -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:extentReportPkg.ExtentReportCls@2f4948e4]" started-at="2025-11-26T15:23:07 IST" name="browserclose" finished-at="2025-11-26T15:23:07 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titleverify status=SUCCESS method=ExtentReportCls.titleverify()[pri:0, instance:extentReportPkg.ExtentReportCls@2f4948e4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="Mustmethod()[pri:0, instance:extentReportPkg.ExtentReportCls@2f4948e4]" started-at="2025-11-26T15:23:07 IST" name="Mustmethod" finished-at="2025-11-26T15:23:08 IST" duration-ms="974" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Mustmethod -->
+      </class> <!-- extentReportPkg.ExtentReportCls -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
